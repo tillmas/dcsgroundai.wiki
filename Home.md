@@ -14,7 +14,7 @@ AI_Commander-->Movement_Orders;
 Movement_Orders-->Zone_Capture;
 Force_Disposition-->Contact_Reporting;
 Movement_Orders-->Contact_Reporting;
-Contact_Reporting--AI_Commander;
+Contact_Reporting-->AI_Commander;
 Zone_Capture-->Zone_Priority;
 ```
 
