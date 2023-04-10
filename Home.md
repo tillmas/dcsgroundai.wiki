@@ -5,6 +5,7 @@ Create a system that uses inputs and outputs similar to those used in military c
 
 ```mermaid
 graph TD;
+Zones-->Higher_Command_Orders;
 Higher_Command_Orders-->AI_Commander;
 AI_Commander-->Force_Disposition;
 Force_Structure-->Force_Disposition;
