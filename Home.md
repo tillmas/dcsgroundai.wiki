@@ -13,6 +13,16 @@ Force Disposition --> Movement Orders;
 AI Commander --> Movement Orders;
 ```
 
+Here is a simple flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
 
 ## Resources:
 
