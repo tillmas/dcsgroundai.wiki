@@ -5,12 +5,12 @@ Create a system that uses inputs and outputs similar to those used in military c
 
 ```mermaid
 graph TD;
-Higher_Command_Attack/Defend_Orders --> AI_Commander;
-AI_Commander --> Force_Structure;
-AI_Commander -- Force_Disposition;
-Force_Structure --> Force_Disposition;
-Force_Disposition --> Movement_Orders;
-AI_Commander --> Movement_Orders;
+Higher_Command_Orders-->AI_Commander;
+AI_Commander-->Force_Structure;
+AI_Commander-->Force_Disposition;
+Force_Structure-->Force_Disposition;
+Force_Disposition-->Movement_Orders;
+AI_Commander-->Movement_Orders;
 ```
 
 ## Resources:
