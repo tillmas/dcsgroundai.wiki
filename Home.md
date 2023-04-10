@@ -17,7 +17,7 @@ Here is a simple flow chart:
 
 ```mermaid
 graph TD;
-    Higher Command-->AI Commander;
+    'Higher Command'-->'AI Commander';
     A-->C;
     B-->D;
     C-->D;
