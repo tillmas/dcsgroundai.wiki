@@ -3,16 +3,16 @@ Welcome to the dcsgroundai wiki!
 ## Concept:
 Create a system that uses inputs and outputs similar to those used in military chains of command to create interesting interactions between ground (AI) and air (player) units in DCS.
 
-'''mermaid
-graph TD;
-Higher Command Attack/Defend Orders --> AI Commander;
-AI Commander --> Force Structure;
-AI Commander -- Force Disposition;
-Force Structure --> Force Disposition;
-Force Disposition --> Movement Orders;
-AI Commander --> Movement Orders;
+`'''mermaid`
+`graph TD;`
+`Higher Command Attack/Defend Orders --> AI Commander;`
+`AI Commander --> Force Structure;`
+`AI Commander -- Force Disposition;`
+`Force Structure --> Force Disposition;`
+`Force Disposition --> Movement Orders;`
+`AI Commander --> Movement Orders;`
 
-'''
+`'''`
 
 ## Resources:
 
