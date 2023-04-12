@@ -7,7 +7,7 @@ Create a system that uses inputs and outputs similar to those used in military c
 graph TD;
 Zone_Priority-->Higher_Command_Orders;
 Higher_Command_Orders-->AI_Commander;
-Higher_Command_Orders-->Mission Brief;
+Higher_Command_Orders-->Mission_Brief;
 AI_Commander-->Force_Disposition;
 Force_Structure-->Force_Disposition;
 Force_Disposition-->Movement_Orders;
