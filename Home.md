@@ -7,6 +7,7 @@ Create a system that uses inputs and outputs similar to those used in military c
 graph TD;
 Zone_Priority-->Higher_Command_Orders;
 Higher_Command_Orders-->AI_Commander;
+Higher_Command_Orders-->Mission Brief;
 AI_Commander-->Force_Disposition;
 Force_Structure-->Force_Disposition;
 Force_Disposition-->Movement_Orders;
@@ -25,6 +26,9 @@ At mission start, this function will draw a number of zones for Blue and a numbe
 ### Higher Command Orders
 With Zone Priority input, this function will allocate zones to lower tier commanders.  The number of zones allocated per commander will vary based on factors that are TBD (e.g. zone priority, distance from the front line, whether zone is currently blue or red).
 
+### Mission Brief
+Based on the zone assignments carried out at the high level command, it is desired to output information to the players so that they can understand what the ground battle will look like for the upcoming mission.
+
 ### AI Commander
 The AI Commander function will be developed to create a force disposition for the forces within its control (provided via the Force Structure table).  This will take zone input from the Higher Command function, as well as parameters to create variability in the way that different commanders respond to similar zone order sets.
 
@@ -32,12 +36,19 @@ The AI Commander function will be developed to create a force disposition for th
 Each AI commander will be provided with a standardized force of a fixed size (notionally a battalion of four companies).
 
 ### Force Disposition
+Once an AI commander is provided with their Zone capture orders, they disposition their force (based on the standard force structure).  This will detail which of their platoons are assigned to which zone actions.  This will be the primary mechanism by which ground commander "personality" is introduced into the algorithms.
 
 ### Movement Orders
+Once disposition is complete, it is translated into mission orders.  It may be useful to create some process by which these movement orders are delayed in their execution, so that the entire ground force doesn't start moving at the same moment.
 
 ### Contact Reporting
+Not for v1
 
 ### Zone Capture
+Using the MIST FSM for monitoring flags, this system can be used to allow an AI commander to request a new mission once their current mission is complete (not for v1)
+
+### Mission Recording
+Not for v1
 
 
 
