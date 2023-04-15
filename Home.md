@@ -6,6 +6,7 @@ Create a system that uses inputs and outputs similar to those used in military c
 ```mermaid
 graph TD;
 Zone_Priority-->Higher_Command_Orders;
+Zone_Priority-->Infantry_Spawning;
 Higher_Command_Orders-->AI_Commander;
 Higher_Command_Orders-->Mission_Brief;
 AI_Commander-->Force_Disposition;
@@ -21,7 +22,10 @@ Zone_Capture-->Mission_Recording;
 ```
 
 ### Zone Priority
-At mission start, this function will draw a number of zones for Blue and a number of zones for Red from the list of all zones in the mission.  
+At mission start, this function will draw a number of zones from the list of all zones in the mission.  It will also parse the existing zones into Red and Blue controlled at start, and be capable of ignoring trigger zones placed in the mission for other purposes.
+
+### Infantry Spawning
+If desired, infantry can be spawned in the zones selected for conflict.
 
 ### Higher Command Orders
 With Zone Priority input, this function will allocate zones to lower tier commanders.  The number of zones allocated per commander will vary based on factors that are TBD (e.g. zone priority, distance from the front line, whether zone is currently blue or red).
