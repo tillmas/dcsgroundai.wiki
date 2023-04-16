@@ -21,6 +21,19 @@ Contact_Reporting-->AI_Commander;
 Zone_Capture-->Mission_Recording;
 ```
 
+## Version 1 Plan:
+In order to achieve a basic functionality, only the following structure is planned for v1.
+
+```mermaid
+graph TD;
+Zone_Priority-->Higher_Command_Orders;
+Higher_Command_Orders-->AI_Commander;
+AI_Commander-->Force_Disposition;
+Force_Structure-->Force_Disposition;
+Force_Disposition-->Movement_Orders;
+AI_Commander-->Movement_Orders;
+```
+
 ### Zone Priority
 At mission start, this function will draw a number of zones from the list of all zones in the mission.  It will also parse the existing zones into Red and Blue controlled at start, and be capable of ignoring trigger zones placed in the mission for other purposes.
 
