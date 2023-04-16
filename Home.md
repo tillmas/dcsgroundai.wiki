@@ -67,6 +67,16 @@ Using the MIST FSM for monitoring flags, this system can be used to allow an AI 
 ### Mission Recording
 Not for v1
 
+## Naming Conventions
+In development, the following naming conventions will be used.
+
+* All DCS ME placed zones that are to be considered neutral by the algorithm shall have the leading prefix GAZ-x in their name (x is the number of this zone, unique to this group)
+* All DCS ME placed zones that are to be considered Red by the algorithm shall have the leading prefix GAZR-y in their name (y is the number of this zone, unique to this group)
+* All DCS ME placed zones that are to be considered Blue by the algorithm shall have the leading prefix GAZB-z in their name (z is the number of this zone, unique to this group)
+* All units will have the prefix GAZ-A-b in their names.  'A' should identify which AI commander manages them, and 'b' should be their unit number.  This can be used to represent the platoons in a company or the companies in a battalion.
+
+For an example of the proper application of the naming convention, please see the reference mission in the code library.
+ 
 
 
 
