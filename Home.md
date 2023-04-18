@@ -10,6 +10,7 @@ Zone_Priority-->Infantry_Spawning;
 Higher_Command_Orders-->AI_Commander;
 Higher_Command_Orders-->Mission_Brief;
 AI_Commander-->Force_Disposition;
+Unit_Type-->Force_Structure
 Force_Structure-->Force_Disposition;
 Force_Disposition-->Movement_Orders;
 AI_Commander-->Movement_Orders;
